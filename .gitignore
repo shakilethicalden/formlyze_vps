@@ -1,7 +1,6 @@
 # ==============================
 # Global
 # ==============================
-.env
 *.log
 __pycache__/
 *.py[cod]
@@ -45,3 +44,4 @@ frontend/.turbo/
 *.vscode/
 Thumbs.db
 ehthumbs.db
+node_modules
